@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # Adel Customer Management API
@@ -173,3 +174,6 @@ Do not leave these placeholders in the final submission. The assignment requires
 
 **Author:** Adel Hussein  
 **Vistula Student ID:** 73405
+=======
+# First-Java-CRUD-REST
+>>>>>>> 28fd64859fb8eacc7aa02bd4bd4dd934a318e76f
