@@ -1,0 +1,52 @@
+### Application information
+GET http://localhost:8080/api/info
+Accept: application/json
+
+### Create a customer
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@example.com"
+}
+
+### Get all customers
+GET http://localhost:8080/api/customers
+Accept: application/json
+
+### Get a customer by ID (change 1 if your generated ID is different)
+GET http://localhost:8080/api/customers/1
+Accept: application/json
+
+### Filter customers by first or last name
+GET http://localhost:8080/api/customers?name=John
+Accept: application/json
+
+### Update a customer (change 1 if necessary)
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Smith",
+  "email": "john.smith@example.com"
+}
+
+### Delete a customer (change 1 if necessary)
+DELETE http://localhost:8080/api/customers/1
+
+### Example 404 response
+GET http://localhost:8080/api/customers/99999
+Accept: application/json
+
+### Example 400 response: invalid email
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "not-an-email"
+}
