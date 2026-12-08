@@ -13,6 +13,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api/customers")
@@ -30,6 +32,15 @@ public class CustomerController {
             return customerService.searchByName(name.trim());
         }
         return customerService.findAll();
+    }
+
+
+        @GetMapping("/statistics")
+    public Map<String, Object> statistics() {
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("totalCustomers", customerService.count());
+        result.put("contributorStudentId", "73226");
+        return result;
     }
 
     @GetMapping("/{id}")
